@@ -87,19 +87,6 @@ patient-management/
 | **Build Tool** | Maven |
 | **Containerization** | Docker |
 
-## 📚 Documentation
-
-Each service has comprehensive beginner-friendly documentation:
-
-- [Patient Service Documentation](patient-service/patient-service_understand.md) - 1,178 lines
-- [Auth Service Documentation](auth-service/auth-service_understand.md) - 1,047 lines
-- [Billing Service Documentation](billing-service/billing-service_understand.md) - 1,046 lines
-- [Analytic Service Documentation](analytic-service/analytic-service_understand.md) - 1,136 lines
-- [API Gateway Documentation](api-gateway/api-gateway_understand.md) - 1,173 lines
-- [Infrastructure Documentation](infrastructure/infrastructure_understand.md) - 1,628 lines
-
-**Total: 7,208 lines of detailed technical documentation!**
-
 ## 🔧 Prerequisites
 
 - Java 21
@@ -202,22 +189,8 @@ mvn exec:java
 - Health checks for databases and services
 - Application Load Balancer health monitoring
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
-
-This project is licensed under the MIT License.
-
 ## 👨‍💻 Author
 
-**Your Name**
+**Jal Dani**
 
-## 🙏 Acknowledgments
-
-- Spring Boot team for excellent framework
-- AWS for cloud infrastructure
-- Apache Kafka for event streaming
-- gRPC for efficient RPC communication
 
