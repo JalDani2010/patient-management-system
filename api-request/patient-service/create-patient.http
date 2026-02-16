@@ -1,0 +1,12 @@
+### POST request to create a patient
+POST http://localhost:4000/api/patients
+Content-Type: application/json
+
+{
+    "name": "Johnn Doe with Billing",
+    "email": "example123456@gmail.com",
+    "address": "123 Main St, Springfield",
+    "dateOfBirth": "1985-06-15",
+    "registeredDate": "2024-01-10"
+}
+###

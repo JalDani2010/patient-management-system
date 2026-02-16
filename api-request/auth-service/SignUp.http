@@ -1,0 +1,9 @@
+### Signup Request
+
+POST http://localhost:4004/auth/signup
+Content-Type: application/json
+{
+    "email": "testuser12345@test.com",
+    "password": "password1234"
+}
+###

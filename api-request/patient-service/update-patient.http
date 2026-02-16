@@ -1,0 +1,13 @@
+### PUT request to update a patient
+
+PUT http://localhost:4000/api/patients/23cfc269-7d58-405c-9ffb-ede073edf221
+Content-Type: application/json
+
+{
+    "name": "Johnn Doe",
+    "email": "exampleeee@gmail.com",
+    "address": "123 Main St, Springfield",
+    "dateOfBirth": "1985-06-15"
+
+}
+###
